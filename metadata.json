@@ -1,0 +1,6 @@
+{
+  "name": "Generator Mechanic AI",
+  "description": "An AI-powered generator diagnostic and wiring diagram analysis assistant for field mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
